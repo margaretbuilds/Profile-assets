@@ -1,74 +1,122 @@
-Margaret Landers-Thompson
+# Margaret Landers-Thompson
 
-Compliance • Operations • Solutions Design
+**AI-Assisted Solutions Designer**
+Healthcare Operations • Workflow Design • Process Improvement
 
-Turning operational challenges into practical workflow solutions.
+Transforming complex business workflows into practical AI-assisted software solutions.
 
-I am a healthcare operations and compliance professional with experience in Federal Independent Dispute Resolution (IDR), appeals administration, medical records review, claims operations, insurance verification, and regulatory documentation.
+---
 
-Throughout my career, I have worked in environments where documentation quality, workflow consistency, regulatory compliance, and timely decision-making directly impact outcomes. Those experiences led me to explore how technology can support better processes, improve consistency, and reduce operational friction.
+I design AI-assisted workflow solutions that turn complex business processes into practical internal applications.
 
-Rather than building software for software’s sake, I focus on solving real business problems through workflow design, documentation standardization, process improvement, and practical solutions development.
+My background in healthcare operations and regulatory compliance gives me a grounding in highly structured, documentation-driven environments. I draw on that experience to identify operational inefficiencies, translate business requirements into software workflows, and build solutions that improve consistency, reduce manual effort, and support better decision-making.
 
-⸻
+---
 
-Areas of Focus
+## Core Capabilities
 
-* Regulatory Review
-* Healthcare Operations
-* Process Improvement
-* Workflow Analysis
-* Documentation Governance
-* Solutions Design
+- AI-Assisted Solution Design
+- Workflow Analysis
+- Business Process Improvement
+- Documentation Standardization
+- Regulatory Compliance
+- Internal Tool Development
+- Requirements Analysis
+- Decision Support Systems
 
-⸻
+---
 
-Featured Solution Concepts
+## Featured Solution Concepts
 
-Healthcare Appeals Documentation Builder
+### Healthcare Appeals Documentation Builder
+**Problem:** Maintaining consistent rationale documentation across complex appeals workflows.
+**Solution:** An AI-assisted workflow application that standardizes review steps and documentation generation.
 
-Designed to support structured review workflows, rationale development, and documentation consistency within appeals environments.
+### Medical Records Review Workbench
+**Problem:** Tracking documentation completeness and findings across multi-stage case review.
+**Solution:** A structured workbench that organizes findings management, case preparation, and review workflow support.
 
-Medical Records Review Workbench
+### Compliance Audit Tracker
+**Problem:** Disconnected audit documentation and corrective action follow-up.
+**Solution:** A tracking tool that centralizes audit documentation, corrective actions, and compliance monitoring.
 
-Focused on documentation completeness, findings management, case preparation, and review workflow support.
+### Vendor Risk Assessment Builder
+**Problem:** Inconsistent, manual vendor evaluation processes.
+**Solution:** A structured builder that standardizes risk-based vendor reviews and documentation.
 
-Compliance Audit Tracker
+### Decision Support Workflow Foundation
+**Problem:** Determination consistency breaking down across multiple operational environments.
+**Solution:** A configurable workflow platform that supports structured reviews and documentation quality at scale.
 
-Created to support audit documentation, corrective action tracking, compliance monitoring, and reporting activities.
+---
 
-Vendor Risk Assessment Builder
-
-Developed to support structured vendor evaluations, risk-based review processes, and documentation management.
-
-Decision Support Workflow Foundation
-
-A configurable workflow platform designed to support structured reviews, determination consistency, and documentation quality across multiple operational environments.
-
-⸻
-
-Why These Projects Exist
+## Why These Projects Exist
 
 Throughout my career, I repeatedly encountered challenges caused by fragmented workflows, inconsistent documentation, manual review processes, and information scattered across multiple systems.
 
-These projects explore practical approaches to addressing those challenges through structured workflows, standardized documentation, and technology-enabled solutions.
+Rather than accept those challenges as "the way things have always been done," I began exploring how AI-assisted development and modern web technologies could turn repetitive, documentation-heavy workflows into structured, user-friendly applications.
 
-Each concept is inspired by real operational experiences and reflects my ongoing interest in improving how organizations manage reviews, documentation, compliance activities, and decision-making processes.
+Each concept here is inspired by real operational experience and reflects my ongoing interest in improving how organizations manage reviews, documentation, compliance, and decision-making.
 
-⸻
+---
 
-Current Focus
+## My Development Process
 
-I am currently expanding my skills in web development, workflow application design, and technology-enabled process improvement while continuing to build on my background in healthcare operations and compliance.
+```
+Business Problem
+      ↓
+Workflow Analysis
+      ↓
+Requirements Design
+      ↓
+AI Collaboration
+      ↓
+Prototype
+      ↓
+Testing
+      ↓
+Iteration
+      ↓
+Solution
+```
 
-⸻
+AI accelerates development, but I remain responsible for the business analysis, architecture, workflow logic, testing, and final implementation decisions.
 
-Portfolio
+---
 
-Explore project demonstrations, workflow concepts, solution case studies, and professional background information:
+## Current Focus
 
-🌐 https://www.margaretbuilds.com
+I'm continuing to expand my expertise in:
 
-⸻
+- AI-assisted application development
+- Business systems analysis
+- Workflow automation
+- Internal tools
+- Frontend development
+- Process improvement
 
-“The best solutions often begin with a simple question: Why does this process work this way?”
+while building practical software solutions inspired by real operational challenges.
+
+---
+
+## What You'll Find Here
+
+- Workflow application prototypes
+- AI-assisted development experiments
+- Internal tool concepts
+- Case studies
+- Solution architecture
+- Documentation-first design
+- Continuous learning
+
+---
+
+## Portfolio
+
+Explore project demonstrations, workflow concepts, solution case studies, and professional background:
+
+🌐 [www.margaretbuilds.com](https://www.margaretbuilds.com)
+
+---
+
+> "The best software doesn't start with code. It starts with understanding the people and processes it's meant to support."
