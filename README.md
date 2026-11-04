@@ -1,119 +1,60 @@
 # Margaret Landers-Thompson
 
-**AI-Assisted Solutions Designer**
-Healthcare Operations • Workflow Design • Process Improvement
+**IAM / ICAM Professional**
+Identity & Access Management • Healthcare Operations • Workflow Design
 
-Transforming complex business workflows into practical AI-assisted software solutions.
+Kentucky, USA
 
----
-
-I design AI-assisted workflow solutions that turn complex business processes into practical internal applications.
-
-My background in healthcare operations and regulatory compliance gives me a grounding in highly structured, documentation-driven environments. I draw on that experience to identify operational inefficiencies, translate business requirements into software workflows, and build solutions that improve consistency, reduce manual effort, and support better decision-making.
+I am building a career in Identity and Access Management (IAM) and Identity, Credential and Access Management (ICAM), drawing on a background in healthcare operations, regulatory documentation and compliance-driven workflows. I design practical, browser-based applications using Human-Led, AI-Assisted Development: AI accelerates the work, and I remain responsible for the analysis, workflow logic, testing and final decisions.
 
 ---
 
-## Core Capabilities
+## Where I Am Focused
 
-- AI-Assisted Solution Design
-- Workflow Analysis
-- Business Process Improvement
-- Documentation Standardization
-- Regulatory Compliance
-- Internal Tool Development
-- Requirements Analysis
-- Decision Support Systems
+I am pursuing IAM Administrator and Junior ICAM System Administrator roles. My IAM work is learning and hands-on practice in a home lab. It is not production enterprise IAM administration, and this repository does not claim otherwise.
 
----
+Knowledge areas I am developing:
 
-## Featured Solution Concepts
-
-### Healthcare Appeals Documentation Builder
-**Problem:** Maintaining consistent rationale documentation across complex appeals workflows.
-**Solution:** An AI-assisted workflow application that standardizes review steps and documentation generation.
-
-### Medical Records Review Workbench
-**Problem:** Tracking documentation completeness and findings across multi-stage case review.
-**Solution:** A structured workbench that organizes findings management, case preparation, and review workflow support.
-
-### Compliance Audit Tracker
-**Problem:** Disconnected audit documentation and corrective action follow-up.
-**Solution:** A tracking tool that centralizes audit documentation, corrective actions, and compliance monitoring.
-
-### Vendor Risk Assessment Builder
-**Problem:** Inconsistent, manual vendor evaluation processes.
-**Solution:** A structured builder that standardizes risk-based vendor reviews and documentation.
-
-### Decision Support Workflow Foundation
-**Problem:** Determination consistency breaking down across multiple operational environments.
-**Solution:** A configurable workflow platform that supports structured reviews and documentation quality at scale.
+- Identity lifecycle (joiner, mover, leaver)
+- Authentication and authorization
+- Role-based access control and least privilege
+- Directory services
+- Provisioning and access governance
+- Auditing and compliance evidence
 
 ---
 
-## Why These Projects Exist
+## Completed Projects
 
-Throughout my career, I repeatedly encountered challenges caused by fragmented workflows, inconsistent documentation, manual review processes, and information scattered across multiple systems.
+Six independent personal projects. All use fictional organizations and sample data; none is owned, deployed, operated or approved by an employer, and none contains employer data.
 
-Rather than accept those challenges as "the way things have always been done," I began exploring how AI-assisted development and modern web technologies could turn repetitive, documentation-heavy workflows into structured, user-friendly applications.
+| Project | What it does |
+|---|---|
+| **Healthcare Decision Support Platform (HDSP)** | Independently designed and developed production-ready v1.0 release of a browser-based platform for structured review and audit-ready determination output. Separate from any workplace version. |
+| **Healthcare Appeals Documentation Builder** | A workflow application for insurance-appeals review that guides the reviewer through structured steps and generates a consistent written rationale. |
+| **Medical Records Review Workbench** | A workbench for preparing medical record reviews, with a records checklist, missing-documentation tracking, readiness scoring, findings and summaries. Not a payment-determination tool. |
+| **Compliance Audit Tracker** | A tracker for compliance work: findings log, risk assessment, compliance scoring, corrective actions and reports. |
+| **Vendor Risk Assessment Builder** | A vendor onboarding tool that applies weighted, risk-based assessment criteria and produces standardized documentation. |
+| **Workforce Capacity Management Portal** | A portal for workforce capacity planning and management. |
 
-Each concept here is inspired by real operational experience and reflects my ongoing interest in improving how organizations manage reviews, documentation, compliance, and decision-making.
+## Work in Progress
+
+**Cypher Demands**: Founder & Product Designer. Work in progress; no further detail is published here.
 
 ---
 
-## My Development Process
+## Development Approach
 
 ```
-Business Problem
-      ↓
-Workflow Analysis
-      ↓
-Requirements Design
-      ↓
-AI Collaboration
-      ↓
-Prototype
-      ↓
-Testing
-      ↓
-Iteration
-      ↓
-Solution
+Business Problem → Workflow Analysis → Requirements → AI Collaboration
+      → Prototype → Testing → Iteration → Solution
 ```
-
-AI accelerates development, but I remain responsible for the business analysis, architecture, workflow logic, testing, and final implementation decisions.
-
----
-
-## Current Focus
-
-I'm continuing to expand my expertise in:
-
-- AI-assisted application development
-- Business systems analysis
-- Workflow automation
-- Internal tools
-- Frontend development
-- Process improvement
-
-while building practical software solutions inspired by real operational challenges.
-
----
-
-## What You'll Find Here
-
-- Workflow application prototypes
-- AI-assisted development experiments
-- Internal tool concepts
-- Case studies
-- Solution architecture
-- Documentation-first design
-- Continuous learning
 
 ---
 
 ## Portfolio
 
-Explore project demonstrations, workflow concepts, solution case studies, and professional background:
+Project demonstrations, case studies, experience and credentials:
 
 🌐 [www.margaretbuilds.com](https://www.margaretbuilds.com)
 
